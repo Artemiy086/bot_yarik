@@ -1,0 +1,235 @@
+2025-10-01 08:27:01,225 - menu_module - ERROR - handle_ai_manager:85 - Error in handle_ai_manager: Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 49
+2025-10-01 08:27:01,226 - menu_module - ERROR - log_error:83 - ERROR in handle_ai_manager (User: 5159492829): Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 49
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\menu.py", line 77, in handle_ai_manager
+    await callback.message.edit_text(
+    ...<3 lines>...
+    )
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\aiogram\methods\base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\aiogram\client\bot.py", line 482, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\aiogram\client\session\base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 185, in make_request
+    response = self.check_response(
+        bot=bot, method=method, status_code=resp.status, content=raw_result
+    )
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\aiogram\client\session\base.py", line 120, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 49
+2025-10-01 08:27:01,239 - error_handler - ERROR - handle_error:124 - ERROR in handle_ai_manager (User: 5159492829): Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 49
+NoneType: None
+2025-10-01 08:27:01,601 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: chat not found
+2025-10-01 08:27:30,691 - database - ERROR - log_error:83 - ERROR in get_referral_earnings (User: 5159492829): column "referral_earnings" does not exist
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 221, in get_referral_earnings
+    result = await self._fetch_row(
+             ^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 52, in _fetch_row
+    return await conn.fetchrow(query, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 748, in fetchrow
+    data = await self._execute(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1864, in _execute
+    result, _ = await self.__execute(
+                ^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1961, in __execute
+    result, stmt = await self._do_execute(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 2004, in _do_execute
+    stmt = await self._get_statement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 432, in _get_statement
+    statement = await self._protocol.prepare(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "asyncpg\\protocol\\protocol.pyx", line 165, in prepare
+asyncpg.exceptions.UndefinedColumnError: column "referral_earnings" does not exist
+2025-10-01 08:27:30,700 - error_handler - ERROR - handle_error:124 - ERROR in get_referral_earnings (User: 5159492829): column "referral_earnings" does not exist
+NoneType: None
+2025-10-01 08:27:31,043 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: chat not found
+2025-10-01 08:30:50,460 - database - ERROR - log_error:83 - ERROR in get_referral_earnings (User: 5159492829): column "referral_earnings" does not exist
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 221, in get_referral_earnings
+    result = await self._fetch_row(
+             ^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 52, in _fetch_row
+    return await conn.fetchrow(query, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 748, in fetchrow
+    data = await self._execute(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1864, in _execute
+    result, _ = await self.__execute(
+                ^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1961, in __execute
+    result, stmt = await self._do_execute(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 2004, in _do_execute
+    stmt = await self._get_statement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 432, in _get_statement
+    statement = await self._protocol.prepare(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "asyncpg\\protocol\\protocol.pyx", line 165, in prepare
+asyncpg.exceptions.UndefinedColumnError: column "referral_earnings" does not exist
+2025-10-01 08:30:50,465 - error_handler - ERROR - handle_error:124 - ERROR in get_referral_earnings (User: 5159492829): column "referral_earnings" does not exist
+NoneType: None
+2025-10-01 08:30:50,928 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: chat not found
+2025-10-01 08:31:03,471 - database - ERROR - log_error:83 - ERROR in add_user (User: 7996419676): column "referred_by" of relation "users" does not exist
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 70, in add_user
+    await self._execute_query(query,
+    ...<7 lines>...
+    )
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 47, in _execute_query
+    return await conn.execute(query, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 352, in execute
+    _, status, _ = await self._execute(
+                   ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1864, in _execute
+    result, _ = await self.__execute(
+                ^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1961, in __execute
+    result, stmt = await self._do_execute(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 2004, in _do_execute
+    stmt = await self._get_statement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 432, in _get_statement
+    statement = await self._protocol.prepare(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "asyncpg\\protocol\\protocol.pyx", line 165, in prepare
+asyncpg.exceptions.UndefinedColumnError: column "referred_by" of relation "users" does not exist
+2025-10-01 08:31:03,474 - error_handler - ERROR - handle_error:124 - ERROR in start_command (User: 7996419676): column "referred_by" of relation "users" does not exist
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\utils\error_handler.py", line 150, in wrapper
+    return await func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\start.py", line 39, in start
+    await db.add_user(user_data)
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 70, in add_user
+    await self._execute_query(query,
+    ...<7 lines>...
+    )
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 47, in _execute_query
+    return await conn.execute(query, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 352, in execute
+    _, status, _ = await self._execute(
+                   ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1864, in _execute
+    result, _ = await self.__execute(
+                ^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1961, in __execute
+    result, stmt = await self._do_execute(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 2004, in _do_execute
+    stmt = await self._get_statement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 432, in _get_statement
+    statement = await self._protocol.prepare(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "asyncpg\\protocol\\protocol.pyx", line 165, in prepare
+asyncpg.exceptions.UndefinedColumnError: column "referred_by" of relation "users" does not exist
+2025-10-01 08:31:03,480 - error_handler - ERROR - handle_error:124 - ERROR in add_user (User: 7996419676): column "referred_by" of relation "users" does not exist
+NoneType: None
+2025-10-01 08:31:03,594 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 896
+2025-10-01 08:31:03,595 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 299
+2025-10-01 08:34:05,331 - menu_module - ERROR - handle_ai_manager:85 - Error in handle_ai_manager: Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 49
+2025-10-01 08:34:05,332 - menu_module - ERROR - log_error:83 - ERROR in handle_ai_manager (User: 7996419676): Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 49
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\menu.py", line 77, in handle_ai_manager
+    await callback.message.edit_text(
+    ...<3 lines>...
+    )
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\aiogram\methods\base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\aiogram\client\bot.py", line 482, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\aiogram\client\session\base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 185, in make_request
+    response = self.check_response(
+        bot=bot, method=method, status_code=resp.status, content=raw_result
+    )
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\aiogram\client\session\base.py", line 120, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 49
+2025-10-01 08:34:05,337 - error_handler - ERROR - handle_error:124 - ERROR in handle_ai_manager (User: 7996419676): Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 49
+NoneType: None
+2025-10-01 08:34:05,729 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: chat not found

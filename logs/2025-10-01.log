@@ -1,0 +1,374 @@
+2025-10-01 08:26:51,286 - bot_main - INFO - <module>:24 - Успешно загружены переменные окружения
+2025-10-01 08:26:51,680 - bot_main - INFO - <module>:24 - Успешно загружены переменные окружения
+2025-10-01 08:26:52,074 - bot_main - INFO - main:85 - Инициализация базы данных...
+2025-10-01 08:26:52,372 - database - INFO - create_pool:33 - Пул соединений с базой данных создан
+2025-10-01 08:26:52,377 - bot_main - INFO - main:90 - Соединение с базой данных установлено
+2025-10-01 08:26:52,377 - bot_main - INFO - main:98 - Менеджер кошелька инициализирован
+2025-10-01 08:26:52,377 - bot_main - INFO - main:115 - Запуск бота...
+2025-10-01 08:26:52,854 - bot_main - INFO - setup_commands:52 - Команды бота установлены
+2025-10-01 08:26:52,854 - bot_main - INFO - on_startup:62 - Бот запущен
+2025-10-01 08:26:57,861 - start_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: start_command
+2025-10-01 08:26:58,120 - database - INFO - create_pool:33 - Пул соединений с базой данных создан
+2025-10-01 08:26:58,129 - database - INFO - log_database_operation:109 - DB_OPERATION - SELECT on users - User ID: 5159492829
+2025-10-01 08:26:58,129 - start_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: already_registered
+2025-10-01 08:27:01,107 - menu_module - INFO - handle_ai_manager:74 - AI Manager clicked by user 5159492829, callback_data: avito_ii
+2025-10-01 08:27:01,107 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: ai_manager_clicked
+2025-10-01 08:27:01,225 - menu_module - ERROR - handle_ai_manager:85 - Error in handle_ai_manager: Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 49
+2025-10-01 08:27:01,226 - menu_module - ERROR - log_error:83 - ERROR in handle_ai_manager (User: 5159492829): Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 49
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\menu.py", line 77, in handle_ai_manager
+    await callback.message.edit_text(
+    ...<3 lines>...
+    )
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\aiogram\methods\base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\aiogram\client\bot.py", line 482, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\aiogram\client\session\base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 185, in make_request
+    response = self.check_response(
+        bot=bot, method=method, status_code=resp.status, content=raw_result
+    )
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\aiogram\client\session\base.py", line 120, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 49
+2025-10-01 08:27:01,239 - error_handler - ERROR - handle_error:124 - ERROR in handle_ai_manager (User: 5159492829): Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 49
+NoneType: None
+2025-10-01 08:27:01,601 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: chat not found
+2025-10-01 08:27:30,682 - profile_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: profile_viewed
+2025-10-01 08:27:30,685 - database - INFO - log_database_operation:109 - DB_OPERATION - SELECT on users - User ID: 5159492829
+2025-10-01 08:27:30,691 - database - ERROR - log_error:83 - ERROR in get_referral_earnings (User: 5159492829): column "referral_earnings" does not exist
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 221, in get_referral_earnings
+    result = await self._fetch_row(
+             ^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 52, in _fetch_row
+    return await conn.fetchrow(query, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 748, in fetchrow
+    data = await self._execute(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1864, in _execute
+    result, _ = await self.__execute(
+                ^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1961, in __execute
+    result, stmt = await self._do_execute(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 2004, in _do_execute
+    stmt = await self._get_statement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 432, in _get_statement
+    statement = await self._protocol.prepare(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "asyncpg\\protocol\\protocol.pyx", line 165, in prepare
+asyncpg.exceptions.UndefinedColumnError: column "referral_earnings" does not exist
+2025-10-01 08:27:30,700 - error_handler - ERROR - handle_error:124 - ERROR in get_referral_earnings (User: 5159492829): column "referral_earnings" does not exist
+NoneType: None
+2025-10-01 08:27:31,043 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: chat not found
+2025-10-01 08:30:39,313 - bot_main - INFO - on_shutdown:70 - Завершение работы бота...
+2025-10-01 08:30:39,320 - database - INFO - close_pool:120 - Пул соединений с базой данных закрыт
+2025-10-01 08:30:39,320 - bot_main - INFO - on_shutdown:72 - Бот остановлен
+2025-10-01 08:30:39,581 - bot_main - INFO - <module>:126 - Бот остановлен пользователем
+2025-10-01 08:30:42,286 - bot_main - INFO - <module>:24 - Успешно загружены переменные окружения
+2025-10-01 08:30:42,634 - bot_main - INFO - <module>:24 - Успешно загружены переменные окружения
+2025-10-01 08:30:42,992 - bot_main - INFO - main:85 - Инициализация базы данных...
+2025-10-01 08:30:43,214 - database - INFO - create_pool:33 - Пул соединений с базой данных создан
+2025-10-01 08:30:43,217 - bot_main - INFO - main:90 - Соединение с базой данных установлено
+2025-10-01 08:30:43,217 - bot_main - INFO - main:98 - Менеджер кошелька инициализирован
+2025-10-01 08:30:43,217 - bot_main - INFO - main:115 - Запуск бота...
+2025-10-01 08:30:43,665 - bot_main - INFO - setup_commands:52 - Команды бота установлены
+2025-10-01 08:30:43,666 - bot_main - INFO - on_startup:62 - Бот запущен
+2025-10-01 08:30:47,897 - start_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: start_command
+2025-10-01 08:30:48,129 - database - INFO - create_pool:33 - Пул соединений с базой данных создан
+2025-10-01 08:30:48,134 - database - INFO - log_database_operation:109 - DB_OPERATION - SELECT on users - User ID: 5159492829
+2025-10-01 08:30:48,134 - start_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: already_registered
+2025-10-01 08:30:50,455 - profile_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: profile_viewed
+2025-10-01 08:30:50,458 - database - INFO - log_database_operation:109 - DB_OPERATION - SELECT on users - User ID: 5159492829
+2025-10-01 08:30:50,460 - database - ERROR - log_error:83 - ERROR in get_referral_earnings (User: 5159492829): column "referral_earnings" does not exist
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 221, in get_referral_earnings
+    result = await self._fetch_row(
+             ^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 52, in _fetch_row
+    return await conn.fetchrow(query, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 748, in fetchrow
+    data = await self._execute(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1864, in _execute
+    result, _ = await self.__execute(
+                ^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1961, in __execute
+    result, stmt = await self._do_execute(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 2004, in _do_execute
+    stmt = await self._get_statement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 432, in _get_statement
+    statement = await self._protocol.prepare(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "asyncpg\\protocol\\protocol.pyx", line 165, in prepare
+asyncpg.exceptions.UndefinedColumnError: column "referral_earnings" does not exist
+2025-10-01 08:30:50,465 - error_handler - ERROR - handle_error:124 - ERROR in get_referral_earnings (User: 5159492829): column "referral_earnings" does not exist
+NoneType: None
+2025-10-01 08:30:50,928 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: chat not found
+2025-10-01 08:31:03,464 - start_module - INFO - log_user_action:62 - USER_ACTION - User 7996419676: start_command
+2025-10-01 08:31:03,464 - start_module - INFO - log_user_action:62 - USER_ACTION - User 7996419676: referral_code_used: 5159492829
+2025-10-01 08:31:03,471 - database - ERROR - log_error:83 - ERROR in add_user (User: 7996419676): column "referred_by" of relation "users" does not exist
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 70, in add_user
+    await self._execute_query(query,
+    ...<7 lines>...
+    )
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 47, in _execute_query
+    return await conn.execute(query, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 352, in execute
+    _, status, _ = await self._execute(
+                   ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1864, in _execute
+    result, _ = await self.__execute(
+                ^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1961, in __execute
+    result, stmt = await self._do_execute(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 2004, in _do_execute
+    stmt = await self._get_statement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 432, in _get_statement
+    statement = await self._protocol.prepare(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "asyncpg\\protocol\\protocol.pyx", line 165, in prepare
+asyncpg.exceptions.UndefinedColumnError: column "referred_by" of relation "users" does not exist
+2025-10-01 08:31:03,474 - error_handler - ERROR - handle_error:124 - ERROR in start_command (User: 7996419676): column "referred_by" of relation "users" does not exist
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\utils\error_handler.py", line 150, in wrapper
+    return await func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\start.py", line 39, in start
+    await db.add_user(user_data)
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 70, in add_user
+    await self._execute_query(query,
+    ...<7 lines>...
+    )
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 47, in _execute_query
+    return await conn.execute(query, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 352, in execute
+    _, status, _ = await self._execute(
+                   ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1864, in _execute
+    result, _ = await self.__execute(
+                ^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1961, in __execute
+    result, stmt = await self._do_execute(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 2004, in _do_execute
+    stmt = await self._get_statement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 432, in _get_statement
+    statement = await self._protocol.prepare(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "asyncpg\\protocol\\protocol.pyx", line 165, in prepare
+asyncpg.exceptions.UndefinedColumnError: column "referred_by" of relation "users" does not exist
+2025-10-01 08:31:03,480 - error_handler - ERROR - handle_error:124 - ERROR in add_user (User: 7996419676): column "referred_by" of relation "users" does not exist
+NoneType: None
+2025-10-01 08:31:03,594 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 896
+2025-10-01 08:31:03,595 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 299
+2025-10-01 08:32:08,284 - migrations - INFO - apply_migrations:34 - Переменные окружения загружены
+2025-10-01 08:32:08,517 - database - INFO - create_pool:33 - Пул соединений с базой данных создан
+2025-10-01 08:32:08,517 - migrations - INFO - apply_migrations:53 - Соединение с базой данных установлено
+2025-10-01 08:32:08,554 - migrations - INFO - create_migrations_table:125 - Таблица migrations создана/проверена
+2025-10-01 08:32:08,560 - migrations - INFO - apply_migrations:73 - Найдено 2 файлов миграций
+2025-10-01 08:32:08,560 - migrations - INFO - apply_migrations:83 - Применяем миграцию: 002-add-wallet-column.sql
+2025-10-01 08:32:08,575 - migrations - INFO - apply_migrations:96 - Миграция 002-add-wallet-column.sql успешно применена
+2025-10-01 08:32:08,575 - migrations - INFO - apply_migrations:83 - Применяем миграцию: 003-add-referral-system.sql
+2025-10-01 08:32:08,598 - migrations - INFO - apply_migrations:96 - Миграция 003-add-referral-system.sql успешно применена
+2025-10-01 08:32:08,598 - migrations - INFO - apply_migrations:102 - Все миграции успешно применены
+2025-10-01 08:32:08,605 - database - INFO - close_pool:120 - Пул соединений с базой данных закрыт
+2025-10-01 08:32:08,606 - migrations - INFO - <module>:148 - Миграции применены успешно
+2025-10-01 08:32:19,042 - bot_main - INFO - on_shutdown:70 - Завершение работы бота...
+2025-10-01 08:32:19,050 - database - INFO - close_pool:120 - Пул соединений с базой данных закрыт
+2025-10-01 08:32:19,050 - bot_main - INFO - on_shutdown:72 - Бот остановлен
+2025-10-01 08:32:19,317 - bot_main - INFO - <module>:126 - Бот остановлен пользователем
+2025-10-01 08:32:22,167 - bot_main - INFO - <module>:24 - Успешно загружены переменные окружения
+2025-10-01 08:32:22,507 - bot_main - INFO - <module>:24 - Успешно загружены переменные окружения
+2025-10-01 08:32:22,854 - bot_main - INFO - main:85 - Инициализация базы данных...
+2025-10-01 08:32:23,086 - database - INFO - create_pool:33 - Пул соединений с базой данных создан
+2025-10-01 08:32:23,088 - bot_main - INFO - main:90 - Соединение с базой данных установлено
+2025-10-01 08:32:23,089 - bot_main - INFO - main:98 - Менеджер кошелька инициализирован
+2025-10-01 08:32:23,089 - bot_main - INFO - main:115 - Запуск бота...
+2025-10-01 08:32:23,537 - bot_main - INFO - setup_commands:52 - Команды бота установлены
+2025-10-01 08:32:23,537 - bot_main - INFO - on_startup:62 - Бот запущен
+2025-10-01 08:32:33,084 - start_module - INFO - log_user_action:62 - USER_ACTION - User 7996419676: start_command
+2025-10-01 08:32:33,084 - start_module - INFO - log_user_action:62 - USER_ACTION - User 7996419676: referral_code_used: 5159492829
+2025-10-01 08:32:33,329 - database - INFO - create_pool:33 - Пул соединений с базой данных создан
+2025-10-01 08:32:33,340 - database - INFO - log_database_operation:109 - DB_OPERATION - INSERT/UPDATE on users - User ID: 7996419676
+2025-10-01 08:32:33,340 - start_module - INFO - log_user_action:62 - USER_ACTION - User 7996419676: user_auto_registered
+2025-10-01 08:32:33,341 - database - INFO - log_database_operation:109 - DB_OPERATION - SELECT on users - User ID: 5159492829
+2025-10-01 08:32:33,349 - database - INFO - log_database_operation:109 - DB_OPERATION - UPDATE on users - Incremented referrals count for User ID: 5159492829
+2025-10-01 08:32:33,349 - start_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: new_referral: 7996419676
+2025-10-01 08:32:44,296 - start_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: start_command
+2025-10-01 08:32:44,298 - database - INFO - log_database_operation:109 - DB_OPERATION - SELECT on users - User ID: 5159492829
+2025-10-01 08:32:44,298 - start_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: already_registered
+2025-10-01 08:32:47,847 - profile_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: profile_viewed
+2025-10-01 08:32:47,849 - database - INFO - log_database_operation:109 - DB_OPERATION - SELECT on users - User ID: 5159492829
+2025-10-01 08:32:51,467 - profile_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: back_to_menu_from_profile
+2025-10-01 08:32:52,688 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: referral_link_requested
+2025-10-01 08:32:52,691 - database - INFO - log_database_operation:109 - DB_OPERATION - SELECT on users - Referrals count for User ID: 5159492829: 1
+2025-10-01 08:32:55,802 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: back_to_main_menu
+2025-10-01 08:32:57,656 - profile_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: profile_viewed
+2025-10-01 08:32:57,658 - database - INFO - log_database_operation:109 - DB_OPERATION - SELECT on users - User ID: 5159492829
+2025-10-01 08:33:01,911 - profile_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: back_to_menu_from_profile
+2025-10-01 08:33:03,768 - wallet_interface - INFO - log_user_action:62 - USER_ACTION - User 5159492829: wallet_viewed
+2025-10-01 08:33:07,909 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: back_to_main_menu
+2025-10-01 08:33:12,629 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: database_purchase_started
+2025-10-01 08:33:19,619 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: back_to_main_menu
+2025-10-01 08:33:21,937 - profile_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: profile_viewed
+2025-10-01 08:33:21,940 - database - INFO - log_database_operation:109 - DB_OPERATION - SELECT on users - User ID: 5159492829
+2025-10-01 08:33:34,947 - profile_module - INFO - log_user_action:62 - USER_ACTION - User 7996419676: profile_viewed
+2025-10-01 08:33:34,949 - database - INFO - log_database_operation:109 - DB_OPERATION - SELECT on users - User ID: 7996419676
+2025-10-01 08:33:53,729 - profile_module - INFO - log_user_action:62 - USER_ACTION - User 7996419676: back_to_menu_from_profile
+2025-10-01 08:34:01,159 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 7996419676: database_purchase_started
+2025-10-01 08:34:03,990 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 7996419676: back_to_main_menu
+2025-10-01 08:34:05,210 - menu_module - INFO - handle_ai_manager:74 - AI Manager clicked by user 7996419676, callback_data: avito_ii
+2025-10-01 08:34:05,210 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 7996419676: ai_manager_clicked
+2025-10-01 08:34:05,331 - menu_module - ERROR - handle_ai_manager:85 - Error in handle_ai_manager: Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 49
+2025-10-01 08:34:05,332 - menu_module - ERROR - log_error:83 - ERROR in handle_ai_manager (User: 7996419676): Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 49
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\menu.py", line 77, in handle_ai_manager
+    await callback.message.edit_text(
+    ...<3 lines>...
+    )
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\aiogram\methods\base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\aiogram\client\bot.py", line 482, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\aiogram\client\session\base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 185, in make_request
+    response = self.check_response(
+        bot=bot, method=method, status_code=resp.status, content=raw_result
+    )
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\aiogram\client\session\base.py", line 120, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 49
+2025-10-01 08:34:05,337 - error_handler - ERROR - handle_error:124 - ERROR in handle_ai_manager (User: 7996419676): Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 49
+NoneType: None
+2025-10-01 08:34:05,729 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: chat not found
+2025-10-01 08:34:53,453 - bot_main - INFO - on_shutdown:70 - Завершение работы бота...
+2025-10-01 08:34:53,461 - database - INFO - close_pool:120 - Пул соединений с базой данных закрыт
+2025-10-01 08:34:53,461 - bot_main - INFO - on_shutdown:72 - Бот остановлен
+2025-10-01 08:34:53,723 - bot_main - INFO - <module>:126 - Бот остановлен пользователем
+2025-10-01 08:34:56,615 - bot_main - INFO - <module>:24 - Успешно загружены переменные окружения
+2025-10-01 08:34:56,978 - bot_main - INFO - <module>:24 - Успешно загружены переменные окружения
+2025-10-01 08:34:57,342 - bot_main - INFO - main:85 - Инициализация базы данных...
+2025-10-01 08:34:57,572 - database - INFO - create_pool:33 - Пул соединений с базой данных создан
+2025-10-01 08:34:57,574 - bot_main - INFO - main:90 - Соединение с базой данных установлено
+2025-10-01 08:34:57,575 - bot_main - INFO - main:98 - Менеджер кошелька инициализирован
+2025-10-01 08:34:57,575 - bot_main - INFO - main:115 - Запуск бота...
+2025-10-01 08:34:58,004 - bot_main - INFO - setup_commands:52 - Команды бота установлены
+2025-10-01 08:34:58,004 - bot_main - INFO - on_startup:62 - Бот запущен
+2025-10-01 08:35:31,020 - start_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: start_command
+2025-10-01 08:35:31,253 - database - INFO - create_pool:33 - Пул соединений с базой данных создан
+2025-10-01 08:35:31,258 - database - INFO - log_database_operation:109 - DB_OPERATION - SELECT on users - User ID: 5159492829
+2025-10-01 08:35:31,259 - start_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: already_registered
+2025-10-01 08:36:31,941 - start_module - INFO - log_user_action:62 - USER_ACTION - User 7996419676: start_command
+2025-10-01 08:36:31,944 - database - INFO - log_database_operation:109 - DB_OPERATION - SELECT on users - User ID: 7996419676
+2025-10-01 08:36:31,944 - start_module - INFO - log_user_action:62 - USER_ACTION - User 7996419676: already_registered
+2025-10-01 08:36:49,980 - bot_main - INFO - on_shutdown:70 - Завершение работы бота...
+2025-10-01 08:36:49,988 - database - INFO - close_pool:120 - Пул соединений с базой данных закрыт
+2025-10-01 08:36:49,988 - bot_main - INFO - on_shutdown:72 - Бот остановлен
+2025-10-01 08:36:50,248 - bot_main - INFO - <module>:126 - Бот остановлен пользователем
+2025-10-01 08:36:53,942 - bot_main - INFO - <module>:24 - Успешно загружены переменные окружения
+2025-10-01 08:36:54,289 - bot_main - INFO - <module>:24 - Успешно загружены переменные окружения
+2025-10-01 08:36:54,639 - bot_main - INFO - main:85 - Инициализация базы данных...
+2025-10-01 08:36:54,876 - database - INFO - create_pool:33 - Пул соединений с базой данных создан
+2025-10-01 08:36:54,879 - bot_main - INFO - main:90 - Соединение с базой данных установлено
+2025-10-01 08:36:54,880 - bot_main - INFO - main:98 - Менеджер кошелька инициализирован
+2025-10-01 08:36:54,880 - bot_main - INFO - main:115 - Запуск бота...
+2025-10-01 08:36:55,334 - bot_main - INFO - setup_commands:52 - Команды бота установлены
+2025-10-01 08:36:55,334 - bot_main - INFO - on_startup:62 - Бот запущен
+2025-10-01 08:36:59,795 - start_module - INFO - log_user_action:62 - USER_ACTION - User 7996419676: start_command
+2025-10-01 08:37:00,037 - database - INFO - create_pool:33 - Пул соединений с базой данных создан
+2025-10-01 08:37:00,042 - database - INFO - log_database_operation:109 - DB_OPERATION - SELECT on users - User ID: 7996419676
+2025-10-01 08:37:00,042 - start_module - INFO - log_user_action:62 - USER_ACTION - User 7996419676: already_registered
+2025-10-01 08:37:02,434 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 7996419676: pf_order_started
+2025-10-01 08:37:03,754 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 7996419676: back_to_main_menu
+2025-10-01 08:37:14,912 - bot_main - INFO - on_shutdown:70 - Завершение работы бота...
+2025-10-01 08:37:14,920 - database - INFO - close_pool:120 - Пул соединений с базой данных закрыт
+2025-10-01 08:37:14,920 - bot_main - INFO - on_shutdown:72 - Бот остановлен
+2025-10-01 08:37:15,182 - bot_main - INFO - <module>:126 - Бот остановлен пользователем

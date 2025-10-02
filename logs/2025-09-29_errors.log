@@ -1,0 +1,292 @@
+2025-09-29 00:41:13,947 - bot_main - ERROR - log_error:83 - ERROR in main: No module named 'logger'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\main.py", line 87, in main
+    from logic.menu import menu_router
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\menu.py", line 9, in <module>
+    from utils.invoice_manager import invoice_manager
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\utils\invoice_manager.py", line 5, in <module>
+    from logger import setup_logger
+ModuleNotFoundError: No module named 'logger'
+2025-09-29 00:41:13,949 - bot_main - ERROR - log_error:83 - ERROR in main_loop: No module named 'logger'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\main.py", line 131, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\main.py", line 87, in main
+    from logic.menu import menu_router
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\menu.py", line 9, in <module>
+    from utils.invoice_manager import invoice_manager
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\utils\invoice_manager.py", line 5, in <module>
+    from logger import setup_logger
+ModuleNotFoundError: No module named 'logger'
+2025-09-29 00:56:16,354 - bot_main - ERROR - log_error:83 - ERROR in main: cannot import name 'help_router' from 'logic.help' (C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\help.py)
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\main.py", line 82, in main
+    from logic.help import help_router
+ImportError: cannot import name 'help_router' from 'logic.help' (C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\help.py)
+2025-09-29 00:56:16,356 - bot_main - ERROR - log_error:83 - ERROR in main_loop: cannot import name 'help_router' from 'logic.help' (C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\help.py)
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\main.py", line 128, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\main.py", line 82, in main
+    from logic.help import help_router
+ImportError: cannot import name 'help_router' from 'logic.help' (C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\help.py)
+2025-09-29 01:10:08,695 - bot_main - ERROR - log_error:83 - ERROR in main: cannot import name 'get_custom_period_keyboard' from 'logic.ikb' (C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\ikb.py)
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\main.py", line 83, in main
+    from logic.menu import menu_router
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\menu.py", line 12, in <module>
+    from logic.ikb import (
+    ...<8 lines>...
+    )
+ImportError: cannot import name 'get_custom_period_keyboard' from 'logic.ikb' (C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\ikb.py)
+2025-09-29 01:10:08,699 - bot_main - ERROR - log_error:83 - ERROR in main_loop: cannot import name 'get_custom_period_keyboard' from 'logic.ikb' (C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\ikb.py)
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\main.py", line 126, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\main.py", line 83, in main
+    from logic.menu import menu_router
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\menu.py", line 12, in <module>
+    from logic.ikb import (
+    ...<8 lines>...
+    )
+ImportError: cannot import name 'get_custom_period_keyboard' from 'logic.ikb' (C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\ikb.py)
+2025-09-29 01:11:37,278 - menu_module - ERROR - log_error:83 - ERROR in handle_order_pf (User: 5159492829): type object 'OrderStates' has no attribute 'WAITING_PERIOD'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\menu.py", line 135, in handle_order_pf
+    await state.set_state(OrderStates.WAITING_PERIOD)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: type object 'OrderStates' has no attribute 'WAITING_PERIOD'
+2025-09-29 01:11:37,283 - error_handler - ERROR - handle_error:124 - ERROR in handle_order_pf (User: 5159492829): type object 'OrderStates' has no attribute 'WAITING_PERIOD'
+NoneType: None
+2025-09-29 01:11:37,595 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: chat not found
+2025-09-29 01:15:52,388 - wallet_purchases - ERROR - log_error:83 - ERROR in confirm_pf_order (User: 5159492829): name 'wallet_manager_instance' is not defined
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\wallet\wallet_purchases.py", line 188, in confirm_pf_order
+    success = await wallet_manager_instance.deduct_funds(
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+NameError: name 'wallet_manager_instance' is not defined
+2025-09-29 01:15:52,427 - error_handler - ERROR - handle_error:124 - ERROR in confirm_pf_order (User: 5159492829): name 'wallet_manager_instance' is not defined
+NoneType: None
+2025-09-29 01:15:52,769 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: chat not found
+2025-09-29 01:18:23,508 - database - ERROR - log_error:83 - ERROR in get_referral_earnings (User: 5159492829): column "referral_earnings" does not exist
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 221, in get_referral_earnings
+    result = await self._fetch_row(
+             ^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 52, in _fetch_row
+    return await conn.fetchrow(query, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 748, in fetchrow
+    data = await self._execute(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1864, in _execute
+    result, _ = await self.__execute(
+                ^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1961, in __execute
+    result, stmt = await self._do_execute(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 2004, in _do_execute
+    stmt = await self._get_statement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 432, in _get_statement
+    statement = await self._protocol.prepare(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "asyncpg\\protocol\\protocol.pyx", line 165, in prepare
+asyncpg.exceptions.UndefinedColumnError: column "referral_earnings" does not exist
+2025-09-29 01:18:23,511 - profile_module - ERROR - log_error:83 - ERROR in profile (User: 5159492829): column "referral_earnings" does not exist
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\profile.py", line 32, in profile
+    referral_earnings = await db.get_referral_earnings(user_id)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 221, in get_referral_earnings
+    result = await self._fetch_row(
+             ^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 52, in _fetch_row
+    return await conn.fetchrow(query, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 748, in fetchrow
+    data = await self._execute(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1864, in _execute
+    result, _ = await self.__execute(
+                ^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1961, in __execute
+    result, stmt = await self._do_execute(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 2004, in _do_execute
+    stmt = await self._get_statement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 432, in _get_statement
+    statement = await self._protocol.prepare(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "asyncpg\\protocol\\protocol.pyx", line 165, in prepare
+asyncpg.exceptions.UndefinedColumnError: column "referral_earnings" does not exist
+2025-09-29 01:18:23,513 - error_handler - ERROR - handle_error:124 - ERROR in get_referral_earnings (User: 5159492829): column "referral_earnings" does not exist
+NoneType: None
+2025-09-29 01:18:23,514 - error_handler - ERROR - handle_error:124 - ERROR in profile (User: 5159492829): column "referral_earnings" does not exist
+NoneType: None
+2025-09-29 01:18:23,837 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: chat not found
+2025-09-29 01:18:23,838 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: chat not found
+2025-09-29 01:23:38,193 - database - ERROR - log_error:83 - ERROR in get_referral_earnings (User: 5159492829): column "referral_earnings" does not exist
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 221, in get_referral_earnings
+    result = await self._fetch_row(
+             ^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 52, in _fetch_row
+    return await conn.fetchrow(query, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 748, in fetchrow
+    data = await self._execute(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1864, in _execute
+    result, _ = await self.__execute(
+                ^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1961, in __execute
+    result, stmt = await self._do_execute(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 2004, in _do_execute
+    stmt = await self._get_statement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 432, in _get_statement
+    statement = await self._protocol.prepare(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "asyncpg\\protocol\\protocol.pyx", line 165, in prepare
+asyncpg.exceptions.UndefinedColumnError: column "referral_earnings" does not exist
+2025-09-29 01:23:38,197 - profile_module - ERROR - log_error:83 - ERROR in profile (User: 5159492829): column "referral_earnings" does not exist
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\profile.py", line 32, in profile
+    referral_earnings = await db.get_referral_earnings(user_id)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 221, in get_referral_earnings
+    result = await self._fetch_row(
+             ^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 52, in _fetch_row
+    return await conn.fetchrow(query, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 748, in fetchrow
+    data = await self._execute(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1864, in _execute
+    result, _ = await self.__execute(
+                ^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1961, in __execute
+    result, stmt = await self._do_execute(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 2004, in _do_execute
+    stmt = await self._get_statement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 432, in _get_statement
+    statement = await self._protocol.prepare(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "asyncpg\\protocol\\protocol.pyx", line 165, in prepare
+asyncpg.exceptions.UndefinedColumnError: column "referral_earnings" does not exist
+2025-09-29 01:23:38,200 - error_handler - ERROR - handle_error:124 - ERROR in get_referral_earnings (User: 5159492829): column "referral_earnings" does not exist
+NoneType: None
+2025-09-29 01:23:38,201 - error_handler - ERROR - handle_error:124 - ERROR in profile (User: 5159492829): column "referral_earnings" does not exist
+NoneType: None
+2025-09-29 01:23:38,527 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: chat not found
+2025-09-29 01:23:38,528 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: chat not found
+2025-09-29 01:29:22,900 - referral_migration - ERROR - apply_referral_migration:20 - DATABASE_URL не установлен в переменных окружения
+2025-09-29 01:30:03,408 - referral_migration - ERROR - apply_referral_migration:25 - DATABASE_URL не установлен в переменных окружения

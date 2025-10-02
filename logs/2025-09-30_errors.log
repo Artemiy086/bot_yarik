@@ -1,0 +1,242 @@
+2025-09-30 23:31:12,505 - database - ERROR - log_error:83 - ERROR in create_pool: [WinError 1225] Удаленный компьютер отклонил это сетевое подключение
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 31, in create_pool
+    self.pool = await asyncpg.create_pool(**DB_CONFIG)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\pool.py", line 418, in _async__init__
+    await self._initialize()
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\pool.py", line 445, in _initialize
+    await first_ch.connect()
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\pool.py", line 132, in connect
+    self._con = await self._pool._get_new_connection()
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\pool.py", line 517, in _get_new_connection
+    con = await self._connect(
+          ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 2421, in connect
+    return await connect_utils._connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<20 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connect_utils.py", line 1075, in _connect
+    raise last_error or exceptions.TargetServerAttributeNotMatched(
+    ...<2 lines>...
+    )
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connect_utils.py", line 1049, in _connect
+    conn = await _connect_addr(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connect_utils.py", line 886, in _connect_addr
+    return await __connect_addr(params, True, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connect_utils.py", line 931, in __connect_addr
+    tr, pr = await connector
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connect_utils.py", line 802, in _create_ssl_connection
+    tr, pr = await loop.create_connection(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        host, port)
+        ^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 1165, in create_connection
+    raise exceptions[0]
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 1135, in create_connection
+    sock = await self._connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+        exceptions, addrinfo, laddr_infos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 1038, in _connect_sock
+    await self.sock_connect(sock, address)
+  File "C:\Program Files\Python313\Lib\asyncio\proactor_events.py", line 726, in sock_connect
+    return await self._proactor.connect(sock, address)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\windows_events.py", line 804, in _poll
+    value = callback(transferred, key, ov)
+  File "C:\Program Files\Python313\Lib\asyncio\windows_events.py", line 600, in finish_connect
+    ov.getresult()
+    ~~~~~~~~~~~~^^
+ConnectionRefusedError: [WinError 1225] Удаленный компьютер отклонил это сетевое подключение
+2025-09-30 23:31:12,570 - bot_main - ERROR - log_error:83 - ERROR in main: [WinError 1225] Удаленный компьютер отклонил это сетевое подключение
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\main.py", line 88, in main
+    await db.create_pool()
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 31, in create_pool
+    self.pool = await asyncpg.create_pool(**DB_CONFIG)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\pool.py", line 418, in _async__init__
+    await self._initialize()
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\pool.py", line 445, in _initialize
+    await first_ch.connect()
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\pool.py", line 132, in connect
+    self._con = await self._pool._get_new_connection()
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\pool.py", line 517, in _get_new_connection
+    con = await self._connect(
+          ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 2421, in connect
+    return await connect_utils._connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<20 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connect_utils.py", line 1075, in _connect
+    raise last_error or exceptions.TargetServerAttributeNotMatched(
+    ...<2 lines>...
+    )
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connect_utils.py", line 1049, in _connect
+    conn = await _connect_addr(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connect_utils.py", line 886, in _connect_addr
+    return await __connect_addr(params, True, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connect_utils.py", line 931, in __connect_addr
+    tr, pr = await connector
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connect_utils.py", line 802, in _create_ssl_connection
+    tr, pr = await loop.create_connection(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        host, port)
+        ^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 1165, in create_connection
+    raise exceptions[0]
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 1135, in create_connection
+    sock = await self._connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+        exceptions, addrinfo, laddr_infos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 1038, in _connect_sock
+    await self.sock_connect(sock, address)
+  File "C:\Program Files\Python313\Lib\asyncio\proactor_events.py", line 726, in sock_connect
+    return await self._proactor.connect(sock, address)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\windows_events.py", line 804, in _poll
+    value = callback(transferred, key, ov)
+  File "C:\Program Files\Python313\Lib\asyncio\windows_events.py", line 600, in finish_connect
+    ov.getresult()
+    ~~~~~~~~~~~~^^
+ConnectionRefusedError: [WinError 1225] Удаленный компьютер отклонил это сетевое подключение
+2025-09-30 23:31:12,575 - bot_main - ERROR - log_error:83 - ERROR in main_loop: [WinError 1225] Удаленный компьютер отклонил это сетевое подключение
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\main.py", line 126, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\main.py", line 88, in main
+    await db.create_pool()
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 31, in create_pool
+    self.pool = await asyncpg.create_pool(**DB_CONFIG)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\pool.py", line 418, in _async__init__
+    await self._initialize()
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\pool.py", line 445, in _initialize
+    await first_ch.connect()
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\pool.py", line 132, in connect
+    self._con = await self._pool._get_new_connection()
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\pool.py", line 517, in _get_new_connection
+    con = await self._connect(
+          ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 2421, in connect
+    return await connect_utils._connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<20 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connect_utils.py", line 1075, in _connect
+    raise last_error or exceptions.TargetServerAttributeNotMatched(
+    ...<2 lines>...
+    )
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connect_utils.py", line 1049, in _connect
+    conn = await _connect_addr(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connect_utils.py", line 886, in _connect_addr
+    return await __connect_addr(params, True, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connect_utils.py", line 931, in __connect_addr
+    tr, pr = await connector
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connect_utils.py", line 802, in _create_ssl_connection
+    tr, pr = await loop.create_connection(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        host, port)
+        ^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 1165, in create_connection
+    raise exceptions[0]
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 1135, in create_connection
+    sock = await self._connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+        exceptions, addrinfo, laddr_infos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 1038, in _connect_sock
+    await self.sock_connect(sock, address)
+  File "C:\Program Files\Python313\Lib\asyncio\proactor_events.py", line 726, in sock_connect
+    return await self._proactor.connect(sock, address)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\windows_events.py", line 804, in _poll
+    value = callback(transferred, key, ov)
+  File "C:\Program Files\Python313\Lib\asyncio\windows_events.py", line 600, in finish_connect
+    ov.getresult()
+    ~~~~~~~~~~~~^^
+ConnectionRefusedError: [WinError 1225] Удаленный компьютер отклонил это сетевое подключение
+2025-09-30 23:47:43,816 - wallet_purchases - ERROR - log_error:83 - ERROR in confirm_pf_order (User: 5159492829): name 'wallet_manager_instance' is not defined
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\wallet\wallet_purchases.py", line 182, in confirm_pf_order
+    success = await wallet_manager_instance.deduct_funds(
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+NameError: name 'wallet_manager_instance' is not defined
+2025-09-30 23:47:43,821 - error_handler - ERROR - handle_error:124 - ERROR in confirm_pf_order (User: 5159492829): name 'wallet_manager_instance' is not defined
+NoneType: None
+2025-09-30 23:47:44,168 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: chat not found
+2025-09-30 23:47:50,544 - menu_module - ERROR - log_error:83 - ERROR in handle_ai_manager (User: 5159492829): Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 49
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\menu.py", line 443, in handle_ai_manager
+    await callback.message.edit_text(
+    ...<3 lines>...
+    )
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\aiogram\methods\base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\aiogram\client\bot.py", line 482, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\aiogram\client\session\base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 185, in make_request
+    response = self.check_response(
+        bot=bot, method=method, status_code=resp.status, content=raw_result
+    )
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\aiogram\client\session\base.py", line 120, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 49
+2025-09-30 23:47:50,552 - error_handler - ERROR - handle_error:124 - ERROR in handle_ai_manager (User: 5159492829): Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 49
+NoneType: None
+2025-09-30 23:47:50,723 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: chat not found

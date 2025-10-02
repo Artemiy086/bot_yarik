@@ -1,0 +1,418 @@
+2025-09-29 00:31:26,394 - bot_main - INFO - <module>:27 - Успешно загружены переменные окружения
+2025-09-29 00:41:13,170 - bot_main - INFO - <module>:27 - Успешно загружены переменные окружения
+2025-09-29 00:41:13,539 - bot_main - INFO - <module>:27 - Успешно загружены переменные окружения
+2025-09-29 00:41:13,947 - bot_main - ERROR - log_error:83 - ERROR in main: No module named 'logger'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\main.py", line 87, in main
+    from logic.menu import menu_router
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\menu.py", line 9, in <module>
+    from utils.invoice_manager import invoice_manager
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\utils\invoice_manager.py", line 5, in <module>
+    from logger import setup_logger
+ModuleNotFoundError: No module named 'logger'
+2025-09-29 00:41:13,949 - bot_main - ERROR - log_error:83 - ERROR in main_loop: No module named 'logger'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\main.py", line 131, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\main.py", line 87, in main
+    from logic.menu import menu_router
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\menu.py", line 9, in <module>
+    from utils.invoice_manager import invoice_manager
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\utils\invoice_manager.py", line 5, in <module>
+    from logger import setup_logger
+ModuleNotFoundError: No module named 'logger'
+2025-09-29 00:42:43,309 - bot_main - INFO - <module>:27 - Успешно загружены переменные окружения
+2025-09-29 00:42:43,670 - bot_main - INFO - <module>:27 - Успешно загружены переменные окружения
+2025-09-29 00:42:44,054 - bot_main - INFO - main:91 - Инициализация базы данных...
+2025-09-29 00:42:44,398 - database - INFO - create_pool:33 - Пул соединений с базой данных создан
+2025-09-29 00:42:44,415 - bot_main - INFO - main:96 - Соединение с базой данных установлено
+2025-09-29 00:42:44,415 - bot_main - INFO - main:104 - Менеджер кошелька инициализирован
+2025-09-29 00:42:44,416 - bot_main - INFO - main:122 - Запуск бота...
+2025-09-29 00:42:44,772 - bot_main - INFO - setup_commands:57 - Команды бота установлены
+2025-09-29 00:42:44,772 - bot_main - INFO - on_startup:67 - Бот запущен
+2025-09-29 00:43:01,276 - start_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: start_command
+2025-09-29 00:43:01,682 - database - INFO - create_pool:33 - Пул соединений с базой данных создан
+2025-09-29 00:43:01,700 - database - INFO - log_database_operation:109 - DB_OPERATION - SELECT on users - User ID: 5159492829
+2025-09-29 00:43:02,219 - start_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: already_registered
+2025-09-29 00:43:07,126 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: menu_opened
+2025-09-29 00:43:11,435 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: pf_order_started
+2025-09-29 00:56:11,977 - bot_main - INFO - on_shutdown:75 - Завершение работы бота...
+2025-09-29 00:56:11,978 - database - INFO - close_pool:117 - Пул соединений с базой данных закрыт
+2025-09-29 00:56:11,978 - bot_main - INFO - on_shutdown:77 - Бот остановлен
+2025-09-29 00:56:12,245 - bot_main - INFO - <module>:133 - Бот остановлен пользователем
+2025-09-29 00:56:15,650 - bot_main - INFO - <module>:24 - Успешно загружены переменные окружения
+2025-09-29 00:56:16,018 - bot_main - INFO - <module>:24 - Успешно загружены переменные окружения
+2025-09-29 00:56:16,354 - bot_main - ERROR - log_error:83 - ERROR in main: cannot import name 'help_router' from 'logic.help' (C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\help.py)
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\main.py", line 82, in main
+    from logic.help import help_router
+ImportError: cannot import name 'help_router' from 'logic.help' (C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\help.py)
+2025-09-29 00:56:16,356 - bot_main - ERROR - log_error:83 - ERROR in main_loop: cannot import name 'help_router' from 'logic.help' (C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\help.py)
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\main.py", line 128, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\main.py", line 82, in main
+    from logic.help import help_router
+ImportError: cannot import name 'help_router' from 'logic.help' (C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\help.py)
+2025-09-29 00:58:14,544 - bot_main - INFO - <module>:24 - Успешно загружены переменные окружения
+2025-09-29 00:58:14,915 - bot_main - INFO - <module>:24 - Успешно загружены переменные окружения
+2025-09-29 00:58:15,303 - bot_main - INFO - main:87 - Инициализация базы данных...
+2025-09-29 00:58:15,551 - database - INFO - create_pool:33 - Пул соединений с базой данных создан
+2025-09-29 00:58:15,554 - bot_main - INFO - main:92 - Соединение с базой данных установлено
+2025-09-29 00:58:15,554 - bot_main - INFO - main:100 - Менеджер кошелька инициализирован
+2025-09-29 00:58:15,554 - bot_main - INFO - main:117 - Запуск бота...
+2025-09-29 00:58:15,884 - bot_main - INFO - setup_commands:54 - Команды бота установлены
+2025-09-29 00:58:15,885 - bot_main - INFO - on_startup:64 - Бот запущен
+2025-09-29 00:58:22,716 - start_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: start_command
+2025-09-29 00:58:23,032 - database - INFO - create_pool:33 - Пул соединений с базой данных создан
+2025-09-29 00:58:23,038 - database - INFO - log_database_operation:109 - DB_OPERATION - SELECT on users - User ID: 5159492829
+2025-09-29 00:58:23,038 - start_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: already_registered
+2025-09-29 00:58:27,278 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: pf_order_started
+2025-09-29 00:58:31,371 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: period_selected - Period: 1
+2025-09-29 01:10:04,476 - bot_main - INFO - on_shutdown:72 - Завершение работы бота...
+2025-09-29 01:10:04,477 - database - INFO - close_pool:120 - Пул соединений с базой данных закрыт
+2025-09-29 01:10:04,477 - bot_main - INFO - on_shutdown:74 - Бот остановлен
+2025-09-29 01:10:04,731 - bot_main - INFO - <module>:128 - Бот остановлен пользователем
+2025-09-29 01:10:07,931 - bot_main - INFO - <module>:24 - Успешно загружены переменные окружения
+2025-09-29 01:10:08,306 - bot_main - INFO - <module>:24 - Успешно загружены переменные окружения
+2025-09-29 01:10:08,695 - bot_main - ERROR - log_error:83 - ERROR in main: cannot import name 'get_custom_period_keyboard' from 'logic.ikb' (C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\ikb.py)
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\main.py", line 83, in main
+    from logic.menu import menu_router
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\menu.py", line 12, in <module>
+    from logic.ikb import (
+    ...<8 lines>...
+    )
+ImportError: cannot import name 'get_custom_period_keyboard' from 'logic.ikb' (C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\ikb.py)
+2025-09-29 01:10:08,699 - bot_main - ERROR - log_error:83 - ERROR in main_loop: cannot import name 'get_custom_period_keyboard' from 'logic.ikb' (C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\ikb.py)
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\main.py", line 126, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Program Files\Python313\Lib\asyncio\base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\main.py", line 83, in main
+    from logic.menu import menu_router
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\menu.py", line 12, in <module>
+    from logic.ikb import (
+    ...<8 lines>...
+    )
+ImportError: cannot import name 'get_custom_period_keyboard' from 'logic.ikb' (C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\ikb.py)
+2025-09-29 01:11:29,631 - bot_main - INFO - <module>:24 - Успешно загружены переменные окружения
+2025-09-29 01:11:29,980 - bot_main - INFO - <module>:24 - Успешно загружены переменные окружения
+2025-09-29 01:11:30,342 - bot_main - INFO - main:87 - Инициализация базы данных...
+2025-09-29 01:11:30,580 - database - INFO - create_pool:33 - Пул соединений с базой данных создан
+2025-09-29 01:11:30,583 - bot_main - INFO - main:92 - Соединение с базой данных установлено
+2025-09-29 01:11:30,583 - bot_main - INFO - main:100 - Менеджер кошелька инициализирован
+2025-09-29 01:11:30,584 - bot_main - INFO - main:117 - Запуск бота...
+2025-09-29 01:11:30,918 - bot_main - INFO - setup_commands:54 - Команды бота установлены
+2025-09-29 01:11:30,918 - bot_main - INFO - on_startup:64 - Бот запущен
+2025-09-29 01:11:34,624 - start_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: start_command
+2025-09-29 01:11:34,880 - database - INFO - create_pool:33 - Пул соединений с базой данных создан
+2025-09-29 01:11:34,885 - database - INFO - log_database_operation:109 - DB_OPERATION - SELECT on users - User ID: 5159492829
+2025-09-29 01:11:34,886 - start_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: already_registered
+2025-09-29 01:11:37,277 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: pf_order_started
+2025-09-29 01:11:37,278 - menu_module - ERROR - log_error:83 - ERROR in handle_order_pf (User: 5159492829): type object 'OrderStates' has no attribute 'WAITING_PERIOD'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\menu.py", line 135, in handle_order_pf
+    await state.set_state(OrderStates.WAITING_PERIOD)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: type object 'OrderStates' has no attribute 'WAITING_PERIOD'
+2025-09-29 01:11:37,283 - error_handler - ERROR - handle_error:124 - ERROR in handle_order_pf (User: 5159492829): type object 'OrderStates' has no attribute 'WAITING_PERIOD'
+NoneType: None
+2025-09-29 01:11:37,595 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: chat not found
+2025-09-29 01:12:23,021 - bot_main - INFO - on_shutdown:72 - Завершение работы бота...
+2025-09-29 01:12:23,029 - database - INFO - close_pool:120 - Пул соединений с базой данных закрыт
+2025-09-29 01:12:23,030 - bot_main - INFO - on_shutdown:74 - Бот остановлен
+2025-09-29 01:12:23,284 - bot_main - INFO - <module>:128 - Бот остановлен пользователем
+2025-09-29 01:12:25,946 - bot_main - INFO - <module>:24 - Успешно загружены переменные окружения
+2025-09-29 01:12:26,316 - bot_main - INFO - <module>:24 - Успешно загружены переменные окружения
+2025-09-29 01:12:26,709 - bot_main - INFO - main:87 - Инициализация базы данных...
+2025-09-29 01:12:27,044 - database - INFO - create_pool:33 - Пул соединений с базой данных создан
+2025-09-29 01:12:27,047 - bot_main - INFO - main:92 - Соединение с базой данных установлено
+2025-09-29 01:12:27,047 - bot_main - INFO - main:100 - Менеджер кошелька инициализирован
+2025-09-29 01:12:27,047 - bot_main - INFO - main:117 - Запуск бота...
+2025-09-29 01:12:27,378 - bot_main - INFO - setup_commands:54 - Команды бота установлены
+2025-09-29 01:12:27,379 - bot_main - INFO - on_startup:64 - Бот запущен
+2025-09-29 01:12:29,942 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: pf_order_started
+2025-09-29 01:12:35,200 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: period_selected - Period: 1
+2025-09-29 01:12:37,086 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: pf_count_selected - PF Count: 15
+2025-09-29 01:12:50,474 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: pf_payment_requested - Cost: 10000, Days: 1, PF: 15
+2025-09-29 01:15:07,917 - bot_main - INFO - on_shutdown:72 - Завершение работы бота...
+2025-09-29 01:15:07,925 - database - INFO - close_pool:120 - Пул соединений с базой данных закрыт
+2025-09-29 01:15:07,926 - bot_main - INFO - on_shutdown:74 - Бот остановлен
+2025-09-29 01:15:08,188 - bot_main - INFO - <module>:128 - Бот остановлен пользователем
+2025-09-29 01:15:11,229 - bot_main - INFO - <module>:24 - Успешно загружены переменные окружения
+2025-09-29 01:15:11,618 - bot_main - INFO - <module>:24 - Успешно загружены переменные окружения
+2025-09-29 01:15:11,992 - bot_main - INFO - main:87 - Инициализация базы данных...
+2025-09-29 01:15:12,243 - database - INFO - create_pool:33 - Пул соединений с базой данных создан
+2025-09-29 01:15:12,246 - bot_main - INFO - main:92 - Соединение с базой данных установлено
+2025-09-29 01:15:12,246 - bot_main - INFO - main:100 - Менеджер кошелька инициализирован
+2025-09-29 01:15:12,246 - bot_main - INFO - main:117 - Запуск бота...
+2025-09-29 01:15:12,572 - bot_main - INFO - setup_commands:54 - Команды бота установлены
+2025-09-29 01:15:12,572 - bot_main - INFO - on_startup:64 - Бот запущен
+2025-09-29 01:15:21,896 - start_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: start_command
+2025-09-29 01:15:22,164 - database - INFO - create_pool:33 - Пул соединений с базой данных создан
+2025-09-29 01:15:22,169 - database - INFO - log_database_operation:109 - DB_OPERATION - SELECT on users - User ID: 5159492829
+2025-09-29 01:15:22,169 - start_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: already_registered
+2025-09-29 01:15:24,197 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: pf_order_started
+2025-09-29 01:15:26,432 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: period_selected - Period: 1
+2025-09-29 01:15:27,663 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: pf_count_selected - PF Count: 15
+2025-09-29 01:15:44,805 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: pf_payment_requested - Cost: 10000, Days: 1, PF: 15
+2025-09-29 01:15:46,787 - wallet_purchases - INFO - log_user_action:62 - USER_ACTION - User 5159492829: pf_order_wallet_started
+2025-09-29 01:15:52,388 - wallet_purchases - ERROR - log_error:83 - ERROR in confirm_pf_order (User: 5159492829): name 'wallet_manager_instance' is not defined
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\wallet\wallet_purchases.py", line 188, in confirm_pf_order
+    success = await wallet_manager_instance.deduct_funds(
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+NameError: name 'wallet_manager_instance' is not defined
+2025-09-29 01:15:52,427 - error_handler - ERROR - handle_error:124 - ERROR in confirm_pf_order (User: 5159492829): name 'wallet_manager_instance' is not defined
+NoneType: None
+2025-09-29 01:15:52,769 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: chat not found
+2025-09-29 01:18:07,836 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: back_to_main_menu
+2025-09-29 01:18:09,808 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: database_purchase_started
+2025-09-29 01:18:11,563 - wallet_purchases - INFO - log_user_action:62 - USER_ACTION - User 5159492829: database_purchase_wallet_started
+2025-09-29 01:18:16,749 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: back_to_main_menu
+2025-09-29 01:18:20,369 - wallet_interface - INFO - log_user_action:62 - USER_ACTION - User 5159492829: wallet_viewed
+2025-09-29 01:18:22,031 - menu_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: back_to_main_menu
+2025-09-29 01:18:23,498 - profile_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: profile_viewed
+2025-09-29 01:18:23,499 - database - INFO - log_database_operation:109 - DB_OPERATION - SELECT on users - User ID: 5159492829
+2025-09-29 01:18:23,508 - database - ERROR - log_error:83 - ERROR in get_referral_earnings (User: 5159492829): column "referral_earnings" does not exist
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 221, in get_referral_earnings
+    result = await self._fetch_row(
+             ^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 52, in _fetch_row
+    return await conn.fetchrow(query, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 748, in fetchrow
+    data = await self._execute(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1864, in _execute
+    result, _ = await self.__execute(
+                ^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1961, in __execute
+    result, stmt = await self._do_execute(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 2004, in _do_execute
+    stmt = await self._get_statement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 432, in _get_statement
+    statement = await self._protocol.prepare(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "asyncpg\\protocol\\protocol.pyx", line 165, in prepare
+asyncpg.exceptions.UndefinedColumnError: column "referral_earnings" does not exist
+2025-09-29 01:18:23,511 - profile_module - ERROR - log_error:83 - ERROR in profile (User: 5159492829): column "referral_earnings" does not exist
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\profile.py", line 32, in profile
+    referral_earnings = await db.get_referral_earnings(user_id)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 221, in get_referral_earnings
+    result = await self._fetch_row(
+             ^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 52, in _fetch_row
+    return await conn.fetchrow(query, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 748, in fetchrow
+    data = await self._execute(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1864, in _execute
+    result, _ = await self.__execute(
+                ^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1961, in __execute
+    result, stmt = await self._do_execute(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 2004, in _do_execute
+    stmt = await self._get_statement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 432, in _get_statement
+    statement = await self._protocol.prepare(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "asyncpg\\protocol\\protocol.pyx", line 165, in prepare
+asyncpg.exceptions.UndefinedColumnError: column "referral_earnings" does not exist
+2025-09-29 01:18:23,513 - error_handler - ERROR - handle_error:124 - ERROR in get_referral_earnings (User: 5159492829): column "referral_earnings" does not exist
+NoneType: None
+2025-09-29 01:18:23,514 - error_handler - ERROR - handle_error:124 - ERROR in profile (User: 5159492829): column "referral_earnings" does not exist
+NoneType: None
+2025-09-29 01:18:23,837 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: chat not found
+2025-09-29 01:18:23,838 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: chat not found
+2025-09-29 01:23:29,739 - bot_main - INFO - on_shutdown:72 - Завершение работы бота...
+2025-09-29 01:23:29,739 - database - INFO - close_pool:120 - Пул соединений с базой данных закрыт
+2025-09-29 01:23:29,740 - bot_main - INFO - on_shutdown:74 - Бот остановлен
+2025-09-29 01:23:30,002 - bot_main - INFO - <module>:128 - Бот остановлен пользователем
+2025-09-29 01:23:32,917 - bot_main - INFO - <module>:24 - Успешно загружены переменные окружения
+2025-09-29 01:23:33,312 - bot_main - INFO - <module>:24 - Успешно загружены переменные окружения
+2025-09-29 01:23:33,712 - bot_main - INFO - main:87 - Инициализация базы данных...
+2025-09-29 01:23:34,049 - database - INFO - create_pool:33 - Пул соединений с базой данных создан
+2025-09-29 01:23:34,053 - bot_main - INFO - main:92 - Соединение с базой данных установлено
+2025-09-29 01:23:34,054 - bot_main - INFO - main:100 - Менеджер кошелька инициализирован
+2025-09-29 01:23:34,054 - bot_main - INFO - main:117 - Запуск бота...
+2025-09-29 01:23:34,397 - bot_main - INFO - setup_commands:54 - Команды бота установлены
+2025-09-29 01:23:34,397 - bot_main - INFO - on_startup:64 - Бот запущен
+2025-09-29 01:23:37,825 - profile_module - INFO - log_user_action:62 - USER_ACTION - User 5159492829: profile_viewed
+2025-09-29 01:23:38,186 - database - INFO - create_pool:33 - Пул соединений с базой данных создан
+2025-09-29 01:23:38,191 - database - INFO - log_database_operation:109 - DB_OPERATION - SELECT on users - User ID: 5159492829
+2025-09-29 01:23:38,193 - database - ERROR - log_error:83 - ERROR in get_referral_earnings (User: 5159492829): column "referral_earnings" does not exist
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 221, in get_referral_earnings
+    result = await self._fetch_row(
+             ^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 52, in _fetch_row
+    return await conn.fetchrow(query, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 748, in fetchrow
+    data = await self._execute(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1864, in _execute
+    result, _ = await self.__execute(
+                ^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1961, in __execute
+    result, stmt = await self._do_execute(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 2004, in _do_execute
+    stmt = await self._get_statement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 432, in _get_statement
+    statement = await self._protocol.prepare(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "asyncpg\\protocol\\protocol.pyx", line 165, in prepare
+asyncpg.exceptions.UndefinedColumnError: column "referral_earnings" does not exist
+2025-09-29 01:23:38,197 - profile_module - ERROR - log_error:83 - ERROR in profile (User: 5159492829): column "referral_earnings" does not exist
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\logic\profile.py", line 32, in profile
+    referral_earnings = await db.get_referral_earnings(user_id)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 221, in get_referral_earnings
+    result = await self._fetch_row(
+             ^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\db\database.py", line 52, in _fetch_row
+    return await conn.fetchrow(query, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 748, in fetchrow
+    data = await self._execute(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1864, in _execute
+    result, _ = await self.__execute(
+                ^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 1961, in __execute
+    result, stmt = await self._do_execute(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 2004, in _do_execute
+    stmt = await self._get_statement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\main\2-work\bot_for_yarik\venv\Lib\site-packages\asyncpg\connection.py", line 432, in _get_statement
+    statement = await self._protocol.prepare(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "asyncpg\\protocol\\protocol.pyx", line 165, in prepare
+asyncpg.exceptions.UndefinedColumnError: column "referral_earnings" does not exist
+2025-09-29 01:23:38,200 - error_handler - ERROR - handle_error:124 - ERROR in get_referral_earnings (User: 5159492829): column "referral_earnings" does not exist
+NoneType: None
+2025-09-29 01:23:38,201 - error_handler - ERROR - handle_error:124 - ERROR in profile (User: 5159492829): column "referral_earnings" does not exist
+NoneType: None
+2025-09-29 01:23:38,527 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: chat not found
+2025-09-29 01:23:38,528 - error_handler - ERROR - send_error_to_group:57 - Ошибка при отправке ошибки в группу: Telegram server says - Bad Request: chat not found
+2025-09-29 01:24:42,447 - bot_main - INFO - on_shutdown:72 - Завершение работы бота...
+2025-09-29 01:24:42,455 - database - INFO - close_pool:120 - Пул соединений с базой данных закрыт
+2025-09-29 01:24:42,455 - bot_main - INFO - on_shutdown:74 - Бот остановлен
+2025-09-29 01:24:42,720 - bot_main - INFO - <module>:128 - Бот остановлен пользователем
+2025-09-29 01:29:22,900 - referral_migration - ERROR - apply_referral_migration:20 - DATABASE_URL не установлен в переменных окружения
+2025-09-29 01:30:03,408 - referral_migration - ERROR - apply_referral_migration:25 - DATABASE_URL не установлен в переменных окружения
